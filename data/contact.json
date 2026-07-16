@@ -1,0 +1,28 @@
+{
+  "office": {
+    "name": "Pulseforge HQ",
+    "addressLine1": "540 Kinetic Avenue, Suite 900",
+    "addressLine2": "San Francisco, CA 94103",
+    "country": "United States"
+  },
+  "phone": "+1 (415) 555-0142",
+  "email": "hello@pulseforge.agency",
+  "businessHours": [
+    { "days": "Monday – Thursday", "hours": "9:00 AM – 7:00 PM PT" },
+    { "days": "Friday", "hours": "9:00 AM – 4:00 PM PT" },
+    { "days": "Saturday – Sunday", "hours": "Closed" }
+  ],
+  "mapEmbedPlaceholder": "Interactive map available on request — 540 Kinetic Avenue, San Francisco, CA",
+  "social": {
+    "twitter": "https://twitter.com/pulseforge",
+    "instagram": "https://instagram.com/pulseforge",
+    "linkedin": "https://linkedin.com/company/pulseforge",
+    "dribbble": "https://dribbble.com/pulseforge",
+    "youtube": "https://youtube.com/@pulseforge"
+  },
+  "departments": [
+    { "label": "New Business", "email": "hello@pulseforge.agency" },
+    { "label": "Careers", "email": "careers@pulseforge.agency" },
+    { "label": "Press", "email": "press@pulseforge.agency" }
+  ]
+}

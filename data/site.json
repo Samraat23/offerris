@@ -1,0 +1,30 @@
+{
+  "name": "Pulseforge",
+  "logoText": "Pulseforge",
+  "tagline": "Kinetic digital experiences for brands that refuse to idle.",
+  "description": "Pulseforge is a kinetic, neon-futurist digital agency building websites, apps, and campaigns for brands that move at the speed of culture.",
+  "url": "https://pulseforge.agency",
+  "email": "hello@pulseforge.agency",
+  "phone": "+1 (415) 555-0142",
+  "foundedYear": 2018,
+  "colors": {
+    "background": "#08080C",
+    "violet": "#8B5CF6",
+    "cyan": "#22D3EE",
+    "magenta": "#F72585",
+    "white": "#FFFFFF"
+  },
+  "social": {
+    "twitter": "https://twitter.com/pulseforge",
+    "instagram": "https://instagram.com/pulseforge",
+    "linkedin": "https://linkedin.com/company/pulseforge",
+    "dribbble": "https://dribbble.com/pulseforge",
+    "youtube": "https://youtube.com/@pulseforge"
+  },
+  "seo": {
+    "titleTemplate": "%s | Pulseforge",
+    "defaultTitle": "Pulseforge — Kinetic Digital Agency",
+    "defaultDescription": "Pulseforge builds websites, apps, and growth engines for brands that move fast. Strategy, design, and engineering fused into one electric current.",
+    "keywords": ["digital agency", "web design", "app development", "SEO", "branding", "Pulseforge"]
+  }
+}

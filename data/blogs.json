@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "performance-is-a-design-decision",
+    "title": "Performance Is a Design Decision, Not an Engineering Afterthought",
+    "excerpt": "Every animation, every font, every hero image is a choice against your load time. Here's how we budget performance before we design a single screen.",
+    "category": "Web Design",
+    "author": "daniel-cho",
+    "date": "2026-06-02",
+    "readingTime": "6 min read",
+    "tags": ["Performance", "Web Design", "Engineering"],
+    "coverGradient": "from-violet-600 via-fuchsia-500 to-cyan-400",
+    "content": [
+      "Most performance conversations happen too late — after the design is approved, after the animations are storyboarded, when an engineer finally opens Lighthouse and watches the score collapse. By then, fixing it means undoing decisions everyone already agreed on.",
+      "We flipped the order. Before any Pulseforge project touches a design tool, we set a performance budget: total JS payload, largest contentful paint target, number of web fonts, animation frame budget. That budget becomes a constraint the design has to work within, the same way a print designer works within a fixed page size.",
+      "The result isn't a compromise — it's a different kind of creativity. Constraints force sharper decisions. A hero animation built against a 200ms budget ends up more confident than one with unlimited room, because every frame has to earn its place.",
+      "If your team is still treating performance as an engineering cleanup pass at the end of a project, you're not just risking slow load times — you're leaving a huge amount of design discipline on the table."
+    ]
+  },
+  {
+    "slug": "email-flows-that-outperform-your-homepage",
+    "title": "The Five Email Flows That Outperform Your Homepage",
+    "excerpt": "Your homepage gets one shot at a cold visitor. Your welcome flow gets five emails and a warm one. Here's why lifecycle email consistently outperforms every other channel we run.",
+    "category": "Email Marketing",
+    "author": "amara-solis",
+    "date": "2026-05-18",
+    "readingTime": "5 min read",
+    "tags": ["Email Marketing", "Lifecycle", "Revenue"],
+    "coverGradient": "from-cyan-400 via-blue-500 to-violet-600",
+    "content": [
+      "Across the client accounts we manage, five flows consistently deliver more revenue per recipient than any paid channel: welcome, browse abandonment, cart abandonment, post-purchase, and win-back. None of them require new traffic — they just capture intent that's already there.",
+      "The mistake most brands make is treating these as a single automated email each, set up once and forgotten. A real welcome flow is four to six emails over two weeks, each doing a specific job: introduce the brand, handle objections, show social proof, and eventually make an offer.",
+      "Segmentation matters more than most brands assume. A browse-abandonment email sent identically to a first-time visitor and a repeat customer is a wasted opportunity — the message, tone, and offer should differ based on lifecycle stage.",
+      "We rebuild these five flows first on almost every new email engagement, before touching campaign strategy. It's the highest-leverage 30 days of work in the entire channel."
+    ]
+  },
+  {
+    "slug": "the-bento-grid-is-not-a-trend",
+    "title": "The Bento Grid Isn't a Trend. It's an Information Hierarchy Tool.",
+    "excerpt": "Bento layouts get dismissed as a Dribbble trend, but the underlying idea — variable-weight grid cells communicating priority — solves a real problem in dense marketing pages.",
+    "category": "Web Design",
+    "author": "leo-fontaine",
+    "date": "2026-05-04",
+    "readingTime": "4 min read",
+    "tags": ["Web Design", "UI Design", "Layout"],
+    "coverGradient": "from-fuchsia-500 via-pink-500 to-orange-400",
+    "content": [
+      "The bento grid — variable-sized cards packed into an asymmetric grid — gets treated as a passing aesthetic, but the pattern solves a genuine layout problem: how do you show ten things at once without implying they're all equally important?",
+      "A uniform grid of equal cards forces every item to compete for the same amount of attention. A bento layout lets you assign visual weight deliberately — the flagship feature gets a large cell, supporting features get smaller ones, and the eye naturally reads the page in priority order.",
+      "The trap is using bento purely decoratively, sizing cells for visual balance instead of information priority. Before laying out a single bento section, we rank every item by actual importance to the user's decision — the grid should be a direct expression of that ranking, not an afterthought.",
+      "Done right, a bento section can replace what used to take three separate page sections, because the hierarchy is doing communication work that copy would otherwise have to do."
+    ]
+  },
+  {
+    "slug": "seo-technical-debt-nobody-audits",
+    "title": "The SEO Technical Debt Nobody Audits Until Rankings Crash",
+    "excerpt": "Redirect chains, orphaned pages, duplicate content from filter parameters — the unglamorous technical issues that quietly cap your organic ceiling.",
+    "category": "SEO",
+    "author": "amara-solis",
+    "date": "2026-04-21",
+    "readingTime": "7 min read",
+    "tags": ["SEO", "Technical SEO", "Site Audits"],
+    "coverGradient": "from-emerald-400 via-cyan-400 to-blue-500",
+    "content": [
+      "Content strategy gets the attention, but the SEO issues that quietly cap organic growth are almost always technical: redirect chains three hops deep, orphaned pages with no internal links pointing to them, and duplicate content generated by filter and sort URL parameters.",
+      "We start every SEO engagement with a full crawl, not a keyword list. In a recent audit, we found a client's product filtering system had generated over 40,000 indexable duplicate URLs — each one diluting the authority that should have concentrated on the canonical product pages.",
+      "Redirect chains are another quiet tax. Every hop between an old URL and its final destination loses a small amount of link equity and adds latency. A site with years of migrations often has chains four or five redirects deep without anyone realizing it.",
+      "None of this is glamorous work, and it rarely shows up in a strategy deck. But it's frequently the difference between a content strategy that compounds and one that plateaus no matter how much you publish."
+    ]
+  },
+  {
+    "slug": "designing-onboarding-people-dont-abandon",
+    "title": "Designing Onboarding Flows People Don't Abandon",
+    "excerpt": "Most app onboarding fails for the same reason: it asks for commitment before it's delivered value. Here's how we sequence flows to earn trust first.",
+    "category": "Product Design",
+    "author": "leo-fontaine",
+    "date": "2026-04-09",
+    "readingTime": "5 min read",
+    "tags": ["UX Design", "Mobile Apps", "Onboarding"],
+    "coverGradient": "from-violet-600 via-purple-500 to-fuchsia-500",
+    "content": [
+      "Onboarding drop-off is almost always a sequencing problem, not a copy problem. Most flows ask for account creation, permissions, and preference-setting before the user has experienced anything the product actually does.",
+      "We design onboarding backward from the first moment of real value — the point where a user sees the product do the thing they downloaded it for. Everything before that moment gets scrutinized: does this screen need to exist before value, or can it move after?",
+      "Permission requests are the most commonly misplaced step. Asking for push notification or camera access before a user understands why creates unnecessary friction and depresses opt-in rates. Contextual requests, triggered at the moment the permission becomes relevant, consistently convert better.",
+      "The onboarding flows we're proudest of are the shortest ones — not because we cut steps, but because we questioned whether each step earned its place before the user had a reason to trust the product."
+    ]
+  },
+  {
+    "slug": "custom-software-vs-off-the-shelf-tools",
+    "title": "When Custom Software Beats Off-the-Shelf Tools (And When It Doesn't)",
+    "excerpt": "Buying software is almost always faster and cheaper than building it — until your workflow doesn't fit the tool anymore. Here's how we help clients make that call.",
+    "category": "Product Strategy",
+    "author": "jonah-webb",
+    "date": "2026-03-27",
+    "readingTime": "6 min read",
+    "tags": ["Custom Software", "Product Strategy", "Engineering"],
+    "coverGradient": "from-cyan-400 via-teal-400 to-emerald-400",
+    "content": [
+      "Our default advice to clients is to buy before they build. Off-the-shelf tools are cheaper, faster to deploy, and maintained by teams whose full-time job is that one problem. Custom software should be the exception, not the default.",
+      "The exception shows up in a predictable pattern: a team has stitched together three or four tools with manual data entry between them, and the workflow itself — the sequence of steps, the decisions being made — has become genuinely unique to how they operate. At that point, off-the-shelf tools stop saving time; they start costing it in translation overhead.",
+      "When we scope a custom build, we look for that signature specifically: is the core workflow actually differentiated, or is this a commodity process that a $50/month SaaS tool already solves? Building custom software for a commodity workflow is the most common expensive mistake we see prospective clients about to make.",
+      "When the answer is genuinely custom, the payoff compounds — every hour saved in a unique daily workflow scales across every person doing that workflow, indefinitely. That's the math that justifies a custom build over a subscription."
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "quote": "Pulseforge rebuilt our site in six weeks and organic conversion jumped 340% inside the first quarter. They think like operators, not just designers.",
+    "name": "Renee Castillo",
+    "role": "VP Marketing",
+    "company": "Northwind Supply Co.",
+    "rating": 5
+  },
+  {
+    "quote": "We'd been burned by two agencies before Pulseforge. The difference was immediate — senior people on every call, and a build that actually shipped on the date they promised.",
+    "name": "Tobias Ahn",
+    "role": "Co-Founder",
+    "company": "Velocore",
+    "rating": 5
+  },
+  {
+    "quote": "Our email flows alone paid for the entire engagement in the first 60 days. The team treats revenue as the scoreboard, which is rare in this industry.",
+    "name": "Nadia Farouk",
+    "role": "Head of eCommerce",
+    "company": "Driftlabs",
+    "rating": 5
+  },
+  {
+    "quote": "The custom platform Pulseforge built replaced three disconnected tools our ops team hated. Adoption was instant because they actually watched how we worked before designing anything.",
+    "name": "Marcus Webb",
+    "role": "COO",
+    "company": "Forgeworks Logistics",
+    "rating": 5
+  },
+  {
+    "quote": "Their design system work is the best we've seen — every new page we ship internally now takes a fraction of the time it used to.",
+    "name": "Elena Voss",
+    "role": "Product Lead",
+    "company": "Astralink",
+    "rating": 4
+  },
+  {
+    "quote": "Pulseforge's SEO team found technical issues our previous agency missed for two years. Rankings started moving within a month of the fixes going live.",
+    "name": "Sam Okafor",
+    "role": "Founder",
+    "company": "Lumenary Goods",
+    "rating": 5
+  },
+  {
+    "quote": "Fast, sharp, and refreshingly direct. No filler decks, no jargon — just clear thinking and clean execution from strategy through launch.",
+    "name": "Isabelle Grant",
+    "role": "Brand Director",
+    "company": "Ampfield",
+    "rating": 5
+  }
+]

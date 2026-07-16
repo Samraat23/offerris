@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "northwind-supply-co",
+    "title": "Northwind Supply Co.",
+    "category": "Website Design & Development",
+    "summary": "A full rebuild of Northwind's e-commerce storefront focused on speed and mobile conversion.",
+    "results": ["340% increase in organic conversion", "1.2s average load time, down from 5.8s", "6-week delivery from kickoff to launch"]
+  },
+  {
+    "slug": "velocore-platform",
+    "title": "Velocore",
+    "category": "Custom Web Application Development",
+    "summary": "A custom operations platform replacing three disconnected internal tools for a logistics startup.",
+    "results": ["70% reduction in manual data entry", "3 legacy tools consolidated into one platform", "Adopted by 100% of ops team within 2 weeks"]
+  },
+  {
+    "slug": "driftlabs-lifecycle",
+    "title": "Driftlabs",
+    "category": "Email Marketing Services",
+    "summary": "Full lifecycle email rebuild spanning welcome, abandonment, and win-back flows.",
+    "results": ["Flows paid for engagement within 60 days", "48% of total revenue now email-attributed", "22% average flow conversion rate"]
+  },
+  {
+    "slug": "astralink-design-system",
+    "title": "Astralink",
+    "category": "UI/UX Design Services",
+    "summary": "A scalable design system and component library built for a fast-growing SaaS product team.",
+    "results": ["60% faster new-page shipping time", "1 unified system across 4 product surfaces", "WCAG 2.2 AA accessibility compliance"]
+  },
+  {
+    "slug": "lumenary-seo-turnaround",
+    "title": "Lumenary Goods",
+    "category": "Search Engine Optimization",
+    "summary": "A technical SEO turnaround fixing years of crawl and indexation issues for a DTC retailer.",
+    "results": ["40,000+ duplicate URLs resolved", "210% increase in organic sessions in 6 months", "Page 1 rankings for 38 priority keywords"]
+  },
+  {
+    "slug": "ampfield-mobile-app",
+    "title": "Ampfield",
+    "category": "Mobile App Development",
+    "summary": "A cross-platform companion app built to increase engagement for a subscription hardware brand.",
+    "results": ["4.8 average App Store rating", "65% 30-day retention rate", "12-week build from design to launch"]
+  }
+]

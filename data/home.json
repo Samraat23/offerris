@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "eyebrow": "Digital Agency // Est. 2018",
+    "headline": "We build brands that move at full voltage.",
+    "subcopy": "Pulseforge fuses strategy, design, and engineering into one kinetic current — websites, apps, and campaigns engineered to convert attention into momentum.",
+    "primaryCta": { "label": "Start a Project", "href": "/contact" },
+    "secondaryCta": { "label": "View Our Work", "href": "/services" },
+    "scrollLabel": "Scroll to explore"
+  },
+  "trustedLogos": {
+    "label": "Powering momentum for ambitious teams",
+    "logos": ["NORTHWIND", "VELOCORE", "ASTRALINK", "FORGEWORKS", "LUMENARY", "KINETIQ", "DRIFTLABS", "AMPFIELD"]
+  },
+  "stats": [
+    { "value": 240, "suffix": "+", "label": "Projects shipped" },
+    { "value": 98, "suffix": "%", "label": "Client retention" },
+    { "value": 6, "suffix": "x", "label": "Average traffic lift" },
+    { "value": 40, "suffix": "M+", "label": "Revenue generated for clients" }
+  ],
+  "about": {
+    "eyebrow": "Who We Are",
+    "headline": "A studio built for brands that refuse to idle.",
+    "copy": "Pulseforge started as a two-person freelance shop chasing a simple idea: most agency work is slow, safe, and forgettable. We built the opposite — a full-stack team of strategists, designers, and engineers who ship fast without cutting corners. Every project runs through the same current: sharp positioning, kinetic design, and code that performs under pressure.",
+    "highlights": [
+      "Full-stack team under one roof — no outsourcing, no hand-offs",
+      "Average 6-week turnaround from kickoff to launch",
+      "Design systems built to scale past a single campaign"
+    ],
+    "cta": { "label": "More About Us", "href": "/about" }
+  },
+  "whyChooseUs": {
+    "eyebrow": "Why Pulseforge",
+    "headline": "Speed and craft aren't a trade-off here.",
+    "subcopy": "We built our entire operating model around shipping fast without the usual agency drag — bloated decks, endless approval chains, and diluted execution.",
+    "items": [
+      {
+        "title": "Senior talent, zero hand-offs",
+        "description": "The strategist who pitches you is the one steering the project. No juniors learning on your budget."
+      },
+      {
+        "title": "Built on data, not vibes",
+        "description": "Every design decision is benchmarked against real conversion data and continuous A/B testing."
+      },
+      {
+        "title": "Engineering-grade delivery",
+        "description": "We treat marketing sites like production software — version control, QA, performance budgets, all of it."
+      },
+      {
+        "title": "Momentum over milestones",
+        "description": "We don't disappear after launch. Retainer partners get continuous iteration, not a static handoff."
+      }
+    ]
+  },
+  "contactCta": {
+    "headline": "Got a brand that's ready to move?",
+    "subcopy": "Tell us where you're headed. We'll tell you how fast we can get you there.",
+    "cta": { "label": "Book a Strategy Call", "href": "/contact" }
+  },
+  "newsletter": {
+    "headline": "Get the Pulse.",
+    "subcopy": "One email a month. Growth tactics, design breakdowns, zero fluff.",
+    "placeholder": "you@company.com",
+    "cta": "Subscribe"
+  }
+}

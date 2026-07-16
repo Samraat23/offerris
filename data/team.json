@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "maya-okonkwo",
+    "name": "Maya Okonkwo",
+    "role": "Founder & Creative Director",
+    "department": "Leadership",
+    "bio": "Maya founded Pulseforge in 2018 after eight years leading brand and product design at two venture-backed startups. She sets the creative bar for every project and still reviews every pixel that ships.",
+    "experience": "14 years in brand & product design",
+    "skills": ["Brand Strategy", "Creative Direction", "Design Systems", "Motion Design"],
+    "social": { "twitter": "https://twitter.com/mayaokonkwo", "linkedin": "https://linkedin.com/in/mayaokonkwo" }
+  },
+  {
+    "slug": "daniel-cho",
+    "name": "Daniel Cho",
+    "role": "Head of Engineering",
+    "department": "Engineering",
+    "bio": "Daniel leads Pulseforge's engineering team, obsessing over performance budgets and clean architecture. Previously a senior engineer at a Series C fintech, he brought production-grade discipline to agency delivery.",
+    "experience": "11 years in full-stack engineering",
+    "skills": ["Next.js", "System Architecture", "Performance Engineering", "DevOps"],
+    "social": { "twitter": "https://twitter.com/danielcho", "linkedin": "https://linkedin.com/in/danielcho", "github": "https://github.com/danielcho" }
+  },
+  {
+    "slug": "priya-ramaswamy",
+    "name": "Priya Ramaswamy",
+    "role": "Director of Strategy",
+    "department": "Strategy",
+    "bio": "Priya turns messy business goals into sharp creative briefs. She leads discovery on every engagement and keeps projects tied to metrics that matter — not just deliverables.",
+    "experience": "10 years in brand & growth strategy",
+    "skills": ["Positioning", "Market Research", "Growth Strategy", "Analytics"],
+    "social": { "linkedin": "https://linkedin.com/in/priyaramaswamy" }
+  },
+  {
+    "slug": "leo-fontaine",
+    "name": "Leo Fontaine",
+    "role": "Lead Product Designer",
+    "department": "Design",
+    "bio": "Leo designs the interfaces Pulseforge is known for — kinetic, glassy, and stress-tested for usability. He came up through fintech and gaming design before joining full-time in 2020.",
+    "experience": "9 years in UI/UX design",
+    "skills": ["Interaction Design", "Prototyping", "Design Systems", "User Research"],
+    "social": { "twitter": "https://twitter.com/leofontaine", "dribbble": "https://dribbble.com/leofontaine" }
+  },
+  {
+    "slug": "amara-solis",
+    "name": "Amara Solis",
+    "role": "Head of Growth Marketing",
+    "department": "Marketing",
+    "bio": "Amara runs Pulseforge's SEO, email, and paid social practices. A former in-house growth lead, she builds every campaign around one question: does this move revenue.",
+    "experience": "8 years in performance marketing",
+    "skills": ["SEO", "Lifecycle Marketing", "Paid Social", "Analytics"],
+    "social": { "linkedin": "https://linkedin.com/in/amarasolis", "instagram": "https://instagram.com/amarasolis" }
+  },
+  {
+    "slug": "jonah-webb",
+    "name": "Jonah Webb",
+    "role": "Senior Full-Stack Engineer",
+    "department": "Engineering",
+    "bio": "Jonah builds the custom web applications and integrations Pulseforge ships for platform-heavy clients. He's the person the team calls when an integration gets weird.",
+    "experience": "7 years in full-stack development",
+    "skills": ["Node.js", "PostgreSQL", "API Design", "Cloud Infrastructure"],
+    "social": { "github": "https://github.com/jonahwebb", "linkedin": "https://linkedin.com/in/jonahwebb" }
+  }
+]

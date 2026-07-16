@@ -1,0 +1,34 @@
+{
+  "primary": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services", "megaMenu": true },
+    { "label": "Blog", "href": "/blog" },
+    { "label": "Team", "href": "/team" },
+    { "label": "Contact Us", "href": "/contact" }
+  ],
+  "servicesMenu": [
+    { "slug": "website-design-development", "title": "Website Design & Development", "description": "Kinetic, conversion-built websites.", "icon": "web" },
+    { "slug": "mobile-app-development", "title": "Mobile App Development", "description": "Native-feel apps for iOS & Android.", "icon": "mobile" },
+    { "slug": "search-engine-optimization", "title": "Search Engine Optimization", "description": "Rank, capture demand, compound growth.", "icon": "seo" },
+    { "slug": "email-marketing-services", "title": "Email Marketing Services", "description": "Lifecycle flows that print revenue.", "icon": "email" },
+    { "slug": "social-media-marketing", "title": "Social Media Marketing", "description": "Scroll-stopping presence, real culture.", "icon": "social" },
+    { "slug": "custom-web-application-development", "title": "Custom Web Application Development", "description": "Bespoke platforms built to scale.", "icon": "webapp" },
+    { "slug": "wordpress-website-development", "title": "WordPress Website Development", "description": "Editable, fast, endlessly extensible.", "icon": "wordpress" },
+    { "slug": "ui-ux-design-services", "title": "UI/UX Design Services", "description": "Interfaces people move through, not around.", "icon": "uiux" }
+  ],
+  "cta": { "label": "Start a Project", "href": "/contact" },
+  "footerQuickLinks": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Team", "href": "/team" },
+    { "label": "Blog", "href": "/blog" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footerResources": [
+    { "label": "Blog", "href": "/blog" },
+    { "label": "FAQ", "href": "/#faq" },
+    { "label": "Privacy Policy", "href": "/privacy-policy" },
+    { "label": "Terms & Conditions", "href": "/terms-and-conditions" }
+  ]
+}

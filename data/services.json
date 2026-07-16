@@ -1,0 +1,298 @@
+[
+  {
+    "slug": "website-design-development",
+    "title": "Website Design & Development",
+    "shortDescription": "Kinetic, conversion-built websites that feel as fast as they load.",
+    "icon": "web",
+    "heroHeadline": "Websites built to move people, not just load pages.",
+    "heroSubcopy": "We design and engineer sites that pair award-worthy motion with brutal performance discipline — because a beautiful site that loads in four seconds is a beautiful site nobody sees.",
+    "benefits": [
+      { "title": "Sub-second load times", "description": "Every build is shipped against a strict performance budget — no bloated frameworks, no dead weight." },
+      { "title": "Motion with intent", "description": "Animation is used to guide attention and signal state, never to decorate for its own sake." },
+      { "title": "Built to convert", "description": "Layouts are informed by heatmap and funnel data from 200+ prior launches, not just aesthetics." },
+      { "title": "Own your codebase", "description": "You get clean, documented source — no proprietary page builders holding your site hostage." }
+    ],
+    "features": [
+      "Custom component design system",
+      "Framer Motion-driven micro-interactions",
+      "Headless CMS integration",
+      "Core Web Vitals optimization",
+      "Accessibility audited to WCAG 2.2 AA",
+      "Analytics & conversion tracking baked in"
+    ],
+    "workflow": [
+      { "title": "Signal", "description": "We audit your current site, competitors, and analytics to find where attention is leaking." },
+      { "title": "Sketch", "description": "Wireframes and content architecture get locked before a single pixel is polished." },
+      { "title": "Charge", "description": "Full visual design in high-fidelity, reviewed against real copy — no lorem ipsum, ever." },
+      { "title": "Build", "description": "Engineering in parallel with QA, performance passes, and staged review environments." },
+      { "title": "Launch", "description": "DNS cutover, monitoring, and a 30-day hypercare window post-launch." }
+    ],
+    "technologies": ["Next.js", "React", "Tailwind CSS", "Framer Motion", "Sanity CMS", "Vercel"],
+    "pricingCta": { "headline": "Websites start at $9,500.", "subcopy": "Scoped in a 20-minute call — no bloated proposals.", "cta": { "label": "Get a Quote", "href": "/contact" } },
+    "faq": [
+      { "question": "How long does a typical website project take?", "answer": "Most marketing sites ship in 5-7 weeks from kickoff. Larger platforms with custom CMS work run 8-12 weeks." },
+      { "question": "Do you work with our existing brand guidelines?", "answer": "Yes — we can build within an established system, or evolve it if the current one is holding the site back." },
+      { "question": "Will I be able to edit the site myself after launch?", "answer": "Every build ships with a CMS your team can use without touching code, plus a short training session." }
+    ],
+    "relatedSlugs": ["ui-ux-design-services", "custom-web-application-development", "wordpress-website-development"]
+  },
+  {
+    "slug": "mobile-app-development",
+    "title": "Mobile App Development",
+    "shortDescription": "Native-feel iOS and Android apps engineered for retention.",
+    "icon": "mobile",
+    "heroHeadline": "Apps people actually keep on their home screen.",
+    "heroSubcopy": "We design and build mobile products with the same performance obsession as our web work — fluid gestures, instant feedback, and interfaces that disappear into the experience.",
+    "benefits": [
+      { "title": "Cross-platform speed", "description": "One codebase, native performance on iOS and Android — cutting build time without cutting quality." },
+      { "title": "Retention-first UX", "description": "Onboarding, push strategy, and interaction design built around your activation metrics from day one." },
+      { "title": "App store ready", "description": "We handle store listing optimization, screenshots, and submission so launch isn't a scramble." },
+      { "title": "Built to iterate", "description": "Feature-flagged architecture means you can ship updates without waiting on a full release cycle." }
+    ],
+    "features": [
+      "React Native cross-platform builds",
+      "Offline-first data architecture",
+      "Push notification & deep-link strategy",
+      "Biometric & secure auth flows",
+      "In-app analytics instrumentation",
+      "App Store & Google Play submission handling"
+    ],
+    "workflow": [
+      { "title": "Signal", "description": "Define core user jobs-to-be-done and the metrics the app needs to move." },
+      { "title": "Sketch", "description": "Flow mapping and low-fi prototypes tested against real users before visual design starts." },
+      { "title": "Charge", "description": "High-fidelity UI design with native platform conventions respected, not fought." },
+      { "title": "Build", "description": "Sprint-based development with weekly TestFlight/internal-track builds for live feedback." },
+      { "title": "Launch", "description": "Store submission, monitoring setup, and a post-launch iteration roadmap." }
+    ],
+    "technologies": ["React Native", "Expo", "Node.js", "Firebase", "GraphQL", "TestFlight"],
+    "pricingCta": { "headline": "App builds start at $28,000.", "subcopy": "Fixed-scope sprints, transparent milestones.", "cta": { "label": "Scope Your App", "href": "/contact" } },
+    "faq": [
+      { "question": "Do you build for both iOS and Android?", "answer": "Yes, by default — we use React Native so both platforms ship from a single codebase and stay in sync." },
+      { "question": "Can you take over an existing app codebase?", "answer": "We regularly inherit apps mid-flight. We start with a codebase and architecture audit before touching features." },
+      { "question": "Who handles app store approval?", "answer": "We manage the full submission process, including responding to reviewer feedback until it's live." }
+    ],
+    "relatedSlugs": ["ui-ux-design-services", "custom-web-application-development", "website-design-development"]
+  },
+  {
+    "slug": "search-engine-optimization",
+    "title": "Search Engine Optimization",
+    "shortDescription": "Technical, content, and authority SEO that compounds.",
+    "icon": "seo",
+    "heroHeadline": "Rank for the searches that actually pay you back.",
+    "heroSubcopy": "We treat SEO as an engineering discipline, not a checklist — technical audits, content architecture, and link strategy working together toward pipeline, not just traffic.",
+    "benefits": [
+      { "title": "Technical foundations first", "description": "We fix crawlability, site speed, and indexation issues before chasing a single keyword." },
+      { "title": "Content mapped to intent", "description": "Every page targets a specific stage of the buyer journey — no generic blog-mill output." },
+      { "title": "Transparent reporting", "description": "Live dashboards tied to rankings, organic revenue, and share of search — not vanity metrics." },
+      { "title": "Built for algorithm shifts", "description": "Strategy is diversified across technical, on-page, and authority signals so no single update wrecks you." }
+    ],
+    "features": [
+      "Full technical SEO audit",
+      "Keyword & topic cluster mapping",
+      "On-page & schema optimization",
+      "Content strategy & editorial calendar",
+      "Digital PR & backlink acquisition",
+      "Monthly performance reporting"
+    ],
+    "workflow": [
+      { "title": "Signal", "description": "Full technical crawl plus competitive gap analysis to find the fastest wins." },
+      { "title": "Sketch", "description": "Topic clusters and priority keyword map built around commercial intent." },
+      { "title": "Charge", "description": "Technical fixes and on-page optimization deployed in prioritized sprints." },
+      { "title": "Build", "description": "Content production and authority building run in parallel, on a fixed cadence." },
+      { "title": "Launch", "description": "Ongoing measurement, reporting, and strategy refinement month over month." }
+    ],
+    "technologies": ["Screaming Frog", "Ahrefs", "Google Search Console", "Google Analytics 4", "Schema.org", "Looker Studio"],
+    "pricingCta": { "headline": "SEO retainers start at $3,200/mo.", "subcopy": "Minimum 6-month engagement — SEO compounds, it doesn't spike.", "cta": { "label": "Request an Audit", "href": "/contact" } },
+    "faq": [
+      { "question": "How soon will we see ranking movement?", "answer": "Technical fixes often show impact within 4-6 weeks. Competitive keyword rankings typically build over 4-6 months." },
+      { "question": "Do you write the content yourselves?", "answer": "Yes, our in-house content team writes and our strategists edit against your brand voice and technical accuracy." },
+      { "question": "Is link building included?", "answer": "Digital PR and outreach-based link acquisition is included in every retainer tier above the starter plan." }
+    ],
+    "relatedSlugs": ["email-marketing-services", "social-media-marketing", "website-design-development"]
+  },
+  {
+    "slug": "email-marketing-services",
+    "title": "Email Marketing Services",
+    "shortDescription": "Lifecycle flows and campaigns that turn a list into revenue.",
+    "icon": "email",
+    "heroHeadline": "Your list is an asset. Let's start compounding it.",
+    "heroSubcopy": "We build lifecycle email programs — welcome flows, abandonment sequences, retention campaigns — engineered around deliverability and revenue per send, not just open rates.",
+    "benefits": [
+      { "title": "Deliverability-first setup", "description": "Domain authentication, warm-up, and list hygiene handled before a single campaign goes out." },
+      { "title": "Flows that run on autopilot", "description": "Welcome, browse-abandon, cart-recovery, and win-back sequences built once, compounding forever." },
+      { "title": "Segmentation that matters", "description": "Behavioral and lifecycle segmentation replaces blanket blasts with relevant, high-converting sends." },
+      { "title": "Revenue-attributed reporting", "description": "Every flow and campaign is tracked to actual revenue, not just clicks." }
+    ],
+    "features": [
+      "Klaviyo / lifecycle platform setup",
+      "Automated flow design & copywriting",
+      "Campaign calendar & A/B testing",
+      "List segmentation & deliverability audits",
+      "Template design system for email",
+      "Monthly revenue attribution reporting"
+    ],
+    "workflow": [
+      { "title": "Signal", "description": "Audit current lists, deliverability health, and existing flow performance." },
+      { "title": "Sketch", "description": "Map the full lifecycle — acquisition through win-back — and prioritize flows by revenue impact." },
+      { "title": "Charge", "description": "Design and copy production for flows and template system." },
+      { "title": "Build", "description": "Flow builds, QA across inbox clients, and staged activation." },
+      { "title": "Launch", "description": "Campaign cadence begins, with ongoing testing and optimization." }
+    ],
+    "technologies": ["Klaviyo", "Postmark", "Litmus", "Figma", "HTML Email", "Google Analytics 4"],
+    "pricingCta": { "headline": "Email programs start at $2,400/mo.", "subcopy": "Includes flow builds, campaigns, and reporting.", "cta": { "label": "Audit My List", "href": "/contact" } },
+    "faq": [
+      { "question": "What platforms do you work with?", "answer": "Primarily Klaviyo, but we also build on Braze, Iterable, and HubSpot depending on your stack." },
+      { "question": "Do you write the email copy?", "answer": "Yes — copywriting is included, developed against your brand voice and tested for performance." },
+      { "question": "How is success measured?", "answer": "We report on revenue per recipient, flow-attributed revenue, and list growth — not just opens and clicks." }
+    ],
+    "relatedSlugs": ["social-media-marketing", "search-engine-optimization", "website-design-development"]
+  },
+  {
+    "slug": "social-media-marketing",
+    "title": "Social Media Marketing",
+    "shortDescription": "Scroll-stopping content and paid strategy that builds culture.",
+    "icon": "social",
+    "heroHeadline": "Presence that feels like culture, not a content calendar.",
+    "heroSubcopy": "We build organic and paid social strategy around what your audience actually watches — native-feeling content, tight community management, and paid amplification that scales what already works.",
+    "benefits": [
+      { "title": "Platform-native creative", "description": "Content is built for how each platform actually behaves — not one asset resized six ways." },
+      { "title": "Community, not just content", "description": "Active engagement and community management to turn followers into repeat customers." },
+      { "title": "Paid that scales winners", "description": "Organic performance data feeds directly into paid targeting and creative testing." },
+      { "title": "Full-funnel reporting", "description": "From impressions to attributed revenue, tracked in one dashboard." }
+    ],
+    "features": [
+      "Content strategy & creative production",
+      "Short-form video editing",
+      "Community management",
+      "Influencer & creator partnerships",
+      "Paid social campaign management",
+      "Monthly performance & creative reporting"
+    ],
+    "workflow": [
+      { "title": "Signal", "description": "Audit current channels, competitors, and audience behavior across platforms." },
+      { "title": "Sketch", "description": "Content pillars and platform-specific strategy defined against brand goals." },
+      { "title": "Charge", "description": "Creative production — video, static, copy — built in batches." },
+      { "title": "Build", "description": "Publishing cadence begins with community management running daily." },
+      { "title": "Launch", "description": "Paid amplification layered on top-performing organic content." }
+    ],
+    "technologies": ["Meta Ads Manager", "TikTok Ads", "CapCut", "Adobe Premiere", "Sprout Social", "Figma"],
+    "pricingCta": { "headline": "Social programs start at $3,800/mo.", "subcopy": "Includes content production, community, and paid management.", "cta": { "label": "See a Sample Calendar", "href": "/contact" } },
+    "faq": [
+      { "question": "Which platforms do you manage?", "answer": "Instagram, TikTok, LinkedIn, and X are our core focus, with YouTube Shorts support on select accounts." },
+      { "question": "Do you handle paid ad spend?", "answer": "Yes — we manage campaign strategy and execution; ad spend is billed separately at cost, no markup." },
+      { "question": "Can you work with our existing creators?", "answer": "Absolutely — we can integrate existing creator relationships or source new ones through our network." }
+    ],
+    "relatedSlugs": ["email-marketing-services", "search-engine-optimization", "ui-ux-design-services"]
+  },
+  {
+    "slug": "custom-web-application-development",
+    "title": "Custom Web Application Development",
+    "shortDescription": "Bespoke platforms and internal tools built to scale.",
+    "icon": "webapp",
+    "heroHeadline": "Software built around how your team actually works.",
+    "heroSubcopy": "From customer portals to internal operations tools, we design and build custom web applications that fit your workflow instead of forcing you into someone else's SaaS.",
+    "benefits": [
+      { "title": "Architecture built to scale", "description": "Systems designed for your growth trajectory, not just today's user count." },
+      { "title": "Full ownership", "description": "You own the code, the infrastructure, and the roadmap — no vendor lock-in." },
+      { "title": "Integration-ready", "description": "Built to connect cleanly with your existing stack — CRM, billing, auth, data warehouse." },
+      { "title": "Security by default", "description": "Auth, data handling, and infrastructure follow modern security practices from day one." }
+    ],
+    "features": [
+      "Custom database & API architecture",
+      "Role-based access & authentication",
+      "Third-party integrations & webhooks",
+      "Admin dashboards & internal tooling",
+      "Cloud infrastructure setup & CI/CD",
+      "Ongoing maintenance & support plans"
+    ],
+    "workflow": [
+      { "title": "Signal", "description": "Deep discovery into workflows, edge cases, and technical constraints." },
+      { "title": "Sketch", "description": "System architecture and data modeling before any UI work begins." },
+      { "title": "Charge", "description": "UI/UX design for core flows, validated with your team before build." },
+      { "title": "Build", "description": "Iterative sprints with staging environments and continuous QA." },
+      { "title": "Launch", "description": "Production deployment, monitoring, and a defined support retainer." }
+    ],
+    "technologies": ["Next.js", "Node.js", "PostgreSQL", "GraphQL", "AWS", "Docker"],
+    "pricingCta": { "headline": "Custom builds start at $45,000.", "subcopy": "Scoped after a technical discovery sprint.", "cta": { "label": "Book Discovery Call", "href": "/contact" } },
+    "faq": [
+      { "question": "How do you scope a custom application?", "answer": "We start with a paid discovery sprint that produces a technical spec, architecture plan, and fixed-scope proposal." },
+      { "question": "Who owns the code and infrastructure?", "answer": "You do, fully — repositories and cloud accounts are set up under your organization from day one." },
+      { "question": "Do you provide ongoing support after launch?", "answer": "Yes, we offer monthly maintenance retainers covering bug fixes, monitoring, and incremental feature work." }
+    ],
+    "relatedSlugs": ["website-design-development", "mobile-app-development", "ui-ux-design-services"]
+  },
+  {
+    "slug": "wordpress-website-development",
+    "title": "WordPress Website Development",
+    "shortDescription": "Editable, fast, endlessly extensible WordPress builds.",
+    "icon": "wordpress",
+    "heroHeadline": "WordPress, without the bloat.",
+    "heroSubcopy": "We build custom WordPress themes from scratch — no page-builder plugin soup — so your team gets full editorial control and your site keeps its speed.",
+    "benefits": [
+      { "title": "Custom-coded, not templated", "description": "Every theme is hand-built for your brand — no recycled marketplace templates." },
+      { "title": "Editors love it", "description": "Custom block editor components mean your team edits content, not fights the CMS." },
+      { "title": "Performance-tuned", "description": "Lean plugin stack and caching strategy keep WordPress sites genuinely fast." },
+      { "title": "Secure by configuration", "description": "Hardened hosting setup, managed updates, and staging workflows built in." }
+    ],
+    "features": [
+      "Custom Gutenberg block library",
+      "Headless WordPress (optional) with Next.js front end",
+      "WooCommerce integration",
+      "Performance & caching configuration",
+      "Managed hosting setup & staging environments",
+      "Editor training & documentation"
+    ],
+    "workflow": [
+      { "title": "Signal", "description": "Content and editorial workflow audit to define what the CMS actually needs to do." },
+      { "title": "Sketch", "description": "Wireframes and custom block architecture planned before design." },
+      { "title": "Charge", "description": "Visual design applied to templates and reusable block components." },
+      { "title": "Build", "description": "Custom theme and block development, tested against real content." },
+      { "title": "Launch", "description": "Migration, hosting cutover, and editor onboarding session." }
+    ],
+    "technologies": ["WordPress", "Gutenberg", "PHP", "WooCommerce", "WPEngine", "Advanced Custom Fields"],
+    "pricingCta": { "headline": "WordPress builds start at $8,200.", "subcopy": "Includes custom theme, blocks, and editor training.", "cta": { "label": "Get a Quote", "href": "/contact" } },
+    "faq": [
+      { "question": "Will this work with our existing plugins?", "answer": "We audit your plugin stack during discovery and rebuild functionality natively wherever it improves speed and security." },
+      { "question": "Can we still edit content ourselves?", "answer": "Yes — that's the whole point. Custom Gutenberg blocks give your team full, guardrailed editorial control." },
+      { "question": "Do you offer headless WordPress?", "answer": "Yes, for teams wanting Next.js front-end performance with WordPress as a pure content backend." }
+    ],
+    "relatedSlugs": ["website-design-development", "search-engine-optimization", "ui-ux-design-services"]
+  },
+  {
+    "slug": "ui-ux-design-services",
+    "title": "UI/UX Design Services",
+    "shortDescription": "Interfaces people move through, not around.",
+    "icon": "uiux",
+    "heroHeadline": "Design that removes friction you didn't know was there.",
+    "heroSubcopy": "We research, prototype, and test interfaces before a single line of production code is written — so what ships is validated, not just pretty.",
+    "benefits": [
+      { "title": "Research-backed decisions", "description": "User interviews and usability testing inform structure before visual design starts." },
+      { "title": "Systems, not screens", "description": "Every project produces a reusable design system, not a one-off set of mockups." },
+      { "title": "Prototyped and tested", "description": "Interactive prototypes get validated with real users before development begins." },
+      { "title": "Handoff that respects engineers", "description": "Specs, tokens, and component docs that make development faster, not slower." }
+    ],
+    "features": [
+      "User research & usability testing",
+      "Information architecture & flow mapping",
+      "High-fidelity UI design systems",
+      "Interactive prototyping",
+      "Accessibility-first design",
+      "Developer-ready handoff documentation"
+    ],
+    "workflow": [
+      { "title": "Signal", "description": "User research, stakeholder interviews, and competitive audits to frame the problem." },
+      { "title": "Sketch", "description": "Information architecture and low-fidelity flows tested with real users." },
+      { "title": "Charge", "description": "High-fidelity UI design and a scalable component design system." },
+      { "title": "Build", "description": "Interactive prototyping and a second round of usability validation." },
+      { "title": "Launch", "description": "Developer handoff with full specs, tokens, and documentation." }
+    ],
+    "technologies": ["Figma", "Framer", "Maze", "Storybook", "Adobe Illustrator", "Zeroheight"],
+    "pricingCta": { "headline": "Design engagements start at $12,000.", "subcopy": "Scoped by product complexity and timeline.", "cta": { "label": "Talk to a Designer", "href": "/contact" } },
+    "faq": [
+      { "question": "Do you do user research or just visual design?", "answer": "Both — research and testing are core to our process, not an optional add-on." },
+      { "question": "What do we receive at handoff?", "answer": "A full Figma design system, interactive prototypes, and developer-ready documentation with tokens and specs." },
+      { "question": "Can you design without building the product?", "answer": "Yes, design-only engagements are common — we hand off cleanly to your internal or external dev team." }
+    ],
+    "relatedSlugs": ["website-design-development", "mobile-app-development", "custom-web-application-development"]
+  }
+]
